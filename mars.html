@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mars | Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body data-planet="Mars">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">♂</span>
+      <div>
+        <p class="eyebrow">Planet</p>
+        <h1>Mars</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#solar-system">Planets</a>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Back</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Red Planet</p>
+        <h2>Mars: a world of canyons, ice caps, and future exploration.</h2>
+        <p>With the deepest canyon in the solar system and frozen polar ice, Mars is the top target for human missions.</p>
+        <div class="hero-actions">
+          <a href="index.html#solar-system" class="btn btn-secondary">View Solar System</a>
+          <button id="favoriteButton" class="btn btn-primary">Add to Favorites</button>
+          <button id="exportPdfButton" class="btn btn-secondary">Export PDF</button>
+        </div>
+      </div>
+      <div class="hero-panel mission-card highlight">
+        <div class="planet-image mars-image"></div>
+        <span class="tag">Quick facts</span>
+        <h3>Explore the red frontier</h3>
+        <p>Mars has a thin atmosphere, roving ice, and evidence of ancient water-carved valleys.</p>
+        <div class="mission-meta">
+          <div>
+            <strong>Orbital period</strong>
+            <span>1.88 Earth years</span>
+          </div>
+          <div>
+            <strong>Moons</strong>
+            <span>2 (Phobos, Deimos)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Planet Facts</p>
+        <h2>Mars at a glance</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>1.52 AU</h3>
+          <p>Distance from Sun</p>
+        </div>
+        <div class="stat-card">
+          <h3>3,390 km</h3>
+          <p>Radius</p>
+        </div>
+        <div class="stat-card">
+          <h3>2</h3>
+          <p>Moons</p>
+        </div>
+      </div>
+      <div class="mission-card" style="margin-top: 1.5rem;">
+        <h3>Notable missions</h3>
+        <p>Rovers like Perseverance and Curiosity are analyzing Martian soil for water signatures and biosignatures.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Solar System Explorer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

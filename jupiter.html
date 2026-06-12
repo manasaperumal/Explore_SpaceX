@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jupiter | Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body data-planet="Jupiter">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">♃</span>
+      <div>
+        <p class="eyebrow">Planet</p>
+        <h1>Jupiter</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#solar-system">Planets</a>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Back</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Gas Giant</p>
+        <h2>Jupiter: the solar system's largest planet.</h2>
+        <p>With a massive storm system and dozens of moons, Jupiter dominates the outer solar system.</p>
+        <div class="hero-actions">
+          <a href="index.html#solar-system" class="btn btn-secondary">View Solar System</a>
+          <button id="favoriteButton" class="btn btn-primary">Add to Favorites</button>
+          <button id="exportPdfButton" class="btn btn-secondary">Export PDF</button>
+        </div>
+      </div>
+      <div class="hero-panel mission-card highlight">
+        <div class="planet-image jupiter-image"></div>
+        <span class="tag">Quick facts</span>
+        <h3>Storms, moons, and gravity</h3>
+        <p>Jupiter's Great Red Spot is a centuries-old storm, and its gravity helped shape the evolution of our planetary system.</p>
+        <div class="mission-meta">
+          <div>
+            <strong>Orbital period</strong>
+            <span>11.86 Earth years</span>
+          </div>
+          <div>
+            <strong>Moons</strong>
+            <span>79+</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Planet Facts</p>
+        <h2>Jupiter at a glance</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>5.20 AU</h3>
+          <p>Distance from Sun</p>
+        </div>
+        <div class="stat-card">
+          <h3>69,911 km</h3>
+          <p>Radius</p>
+        </div>
+        <div class="stat-card">
+          <h3>79+</h3>
+          <p>Moons</p>
+        </div>
+      </div>
+      <div class="mission-card" style="margin-top: 1.5rem;">
+        <h3>Notable missions</h3>
+        <p>NASA's Juno spacecraft is mapping Jupiter's gravitational field and atmospheric structure from polar orbit.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Solar System Explorer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

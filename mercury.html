@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mercury | Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body data-planet="Mercury">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">☿</span>
+      <div>
+        <p class="eyebrow">Planet</p>
+        <h1>Mercury</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#solar-system">Planets</a>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Back</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Inner Planet</p>
+        <h2>Mercury: the smallest world in our solar system.</h2>
+        <p>Closest to the Sun, Mercury has a rocky surface, extreme temperatures, and a fast 88-day orbit.</p>
+        <div class="hero-actions">
+          <a href="index.html#solar-system" class="btn btn-secondary">View Solar System</a>
+          <button id="favoriteButton" class="btn btn-primary">Add to Favorites</button>
+          <button id="exportPdfButton" class="btn btn-secondary">Export PDF</button>
+        </div>
+      </div>
+      <div class="hero-panel mission-card highlight">
+        <div class="planet-image mercury-image"></div>
+        <span class="tag">Quick facts</span>
+        <h3>Surface, orbit, and missions</h3>
+        <p>Mercury's thin exosphere and cratered landscape are features of a planet shaped by a long history of solar wind and impacts.</p>
+        <div class="mission-meta">
+          <div>
+            <strong>Orbital period</strong>
+            <span>88 Earth days</span>
+          </div>
+          <div>
+            <strong>Average temp</strong>
+            <span>-173 to 427°C</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Planet Facts</p>
+        <h2>Mercury at a glance</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>0.39 AU</h3>
+          <p>Distance from Sun</p>
+        </div>
+        <div class="stat-card">
+          <h3>2,440 km</h3>
+          <p>Radius</p>
+        </div>
+        <div class="stat-card">
+          <h3>0</h3>
+          <p>Moons</p>
+        </div>
+      </div>
+      <div class="mission-card" style="margin-top: 1.5rem;">
+        <h3>Notable mission</h3>
+        <p>NASA's MESSENGER orbited Mercury for four years and mapped its magnetic field, geology, and surface composition.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Solar System Explorer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

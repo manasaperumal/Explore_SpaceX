@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neptune | Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body data-planet="Neptune">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">♆</span>
+      <div>
+        <p class="eyebrow">Planet</p>
+        <h1>Neptune</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#solar-system">Planets</a>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Back</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Deep Blue</p>
+        <h2>Neptune: the remote world with supersonic storms.</h2>
+        <p>Neptune is the farthest known planet, with powerful winds and deep blue skies shaped by methane.</p>
+        <div class="hero-actions">
+          <a href="index.html#solar-system" class="btn btn-secondary">View Solar System</a>
+          <button id="favoriteButton" class="btn btn-primary">Add to Favorites</button>
+          <button id="exportPdfButton" class="btn btn-secondary">Export PDF</button>
+        </div>
+      </div>
+      <div class="hero-panel mission-card highlight">
+        <div class="planet-image neptune-image"></div>
+        <span class="tag">Quick facts</span>
+        <h3>Fast winds and icy blue color</h3>
+        <p>Neptune's atmosphere hides a dynamic weather system with storm bands and dark vortices.</p>
+        <div class="mission-meta">
+          <div>
+            <strong>Orbital period</strong>
+            <span>164.8 Earth years</span>
+          </div>
+          <div>
+            <strong>Moons</strong>
+            <span>14</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Planet Facts</p>
+        <h2>Neptune at a glance</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>30.1 AU</h3>
+          <p>Distance from Sun</p>
+        </div>
+        <div class="stat-card">
+          <h3>24,622 km</h3>
+          <p>Radius</p>
+        </div>
+        <div class="stat-card">
+          <h3>14</h3>
+          <p>Moons</p>
+        </div>
+      </div>
+      <div class="mission-card" style="margin-top: 1.5rem;">
+        <h3>Notable mission</h3>
+        <p>Voyager 2 remains the only spacecraft to have visited Neptune, revealing its rings and storm systems.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Solar System Explorer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

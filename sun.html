@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sun | Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body data-planet="Sun">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">☼</span>
+      <div>
+        <p class="eyebrow">Star</p>
+        <h1>Sun</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#solar-system">Planets</a>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Back</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Solar Engine</p>
+        <h2>The Sun: the glowing center of our solar system.</h2>
+        <p>Our star provides the light and heat that powers every planet, shape weather, and enables life on Earth.</p>
+        <div class="hero-actions">
+          <a href="index.html#solar-system" class="btn btn-secondary">View Solar System</a>
+          <button id="favoriteButton" class="btn btn-primary">Add to Favorites</button>
+          <button id="exportPdfButton" class="btn btn-secondary">Export PDF</button>
+        </div>
+      </div>
+      <div class="hero-panel mission-card highlight">
+        <div class="planet-image sun-image"></div>
+        <span class="tag">Quick facts</span>
+        <h3>Star type and power output</h3>
+        <p>The Sun is a G-type main-sequence star, producing immense energy through nuclear fusion in its core.</p>
+        <div class="mission-meta">
+          <div>
+            <strong>Composition</strong>
+            <span>Hydrogen + Helium</span>
+          </div>
+          <div>
+            <strong>Surface temp</strong>
+            <span>≈5,500°C</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Sun Facts</p>
+        <h2>Our star in detail</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>1 AU</h3>
+          <p>Distance used as orbital baseline</p>
+        </div>
+        <div class="stat-card">
+          <h3>1.39M km</h3>
+          <p>Diameter</p>
+        </div>
+        <div class="stat-card">
+          <h3>99.8%</h3>
+          <p>Mass of the solar system</p>
+        </div>
+      </div>
+      <div class="mission-card" style="margin-top: 1.5rem;">
+        <h3>Solar observing missions</h3>
+        <p>Spacecraft like Parker Solar Probe and Solar Orbiter are studying the Sun's corona, solar wind, and magnetic fields.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Solar System Explorer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

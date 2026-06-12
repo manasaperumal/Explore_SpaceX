@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saturn | Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body data-planet="Saturn">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">♄</span>
+      <div>
+        <p class="eyebrow">Planet</p>
+        <h1>Saturn</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#solar-system">Planets</a>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Back</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Ringed Giant</p>
+        <h2>Saturn: the iconic ringed world.</h2>
+        <p>Known for its bright rings, Saturn hosts dozens of moons and a low-density atmosphere.</p>
+        <div class="hero-actions">
+          <a href="index.html#solar-system" class="btn btn-secondary">View Solar System</a>
+          <button id="favoriteButton" class="btn btn-primary">Add to Favorites</button>
+          <button id="exportPdfButton" class="btn btn-secondary">Export PDF</button>
+        </div>
+      </div>
+      <div class="hero-panel mission-card highlight">
+        <div class="planet-image saturn-image"></div>
+        <span class="tag">Quick facts</span>
+        <h3>Rings, moons, and ice</h3>
+        <p>Saturn's ring system is made of ice and rock, and many moons hide subsurface oceans and icy landscapes.</p>
+        <div class="mission-meta">
+          <div>
+            <strong>Orbital period</strong>
+            <span>29.5 Earth years</span>
+          </div>
+          <div>
+            <strong>Moons</strong>
+            <span>83+</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Planet Facts</p>
+        <h2>Saturn at a glance</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>9.58 AU</h3>
+          <p>Distance from Sun</p>
+        </div>
+        <div class="stat-card">
+          <h3>58,232 km</h3>
+          <p>Radius</p>
+        </div>
+        <div class="stat-card">
+          <h3>83+</h3>
+          <p>Moons</p>
+        </div>
+      </div>
+      <div class="mission-card" style="margin-top: 1.5rem;">
+        <h3>Notable mission</h3>
+        <p>ESA's Cassini spacecraft studied Saturn's rings and moons for 13 years, revealing its dynamic system.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Solar System Explorer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

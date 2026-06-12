@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Venus | Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body data-planet="Venus">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">♀</span>
+      <div>
+        <p class="eyebrow">Planet</p>
+        <h1>Venus</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#solar-system">Planets</a>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Back</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Inferno World</p>
+        <h2>Venus: dense clouds and extreme greenhouse heat.</h2>
+        <p>This thick-atmosphere planet is hotter than Mercury and holds clues to runaway climate conditions.</p>
+        <div class="hero-actions">
+          <a href="index.html#solar-system" class="btn btn-secondary">View Solar System</a>
+          <button id="favoriteButton" class="btn btn-primary">Add to Favorites</button>
+          <button id="exportPdfButton" class="btn btn-secondary">Export PDF</button>
+        </div>
+      </div>
+      <div class="hero-panel mission-card highlight">
+        <div class="planet-image venus-image"></div>
+        <span class="tag">Quick facts</span>
+        <h3>Acid clouds and volcanic plains</h3>
+        <p>Venus features a CO₂-rich atmosphere, sulfuric acid clouds, and widespread volcanic flows.</p>
+        <div class="mission-meta">
+          <div>
+            <strong>Orbital period</strong>
+            <span>225 Earth days</span>
+          </div>
+          <div>
+            <strong>Surface temp</strong>
+            <span>≈462°C</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Planet Facts</p>
+        <h2>Venus at a glance</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>0.72 AU</h3>
+          <p>Distance from Sun</p>
+        </div>
+        <div class="stat-card">
+          <h3>6,052 km</h3>
+          <p>Radius</p>
+        </div>
+        <div class="stat-card">
+          <h3>0</h3>
+          <p>Moons</p>
+        </div>
+      </div>
+      <div class="mission-card" style="margin-top: 1.5rem;">
+        <h3>Notable mission</h3>
+        <p>NASA's Magellan radar-mapped Venus's surface, revealing impact craters, volcanoes, and vast lava plains.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Solar System Explorer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

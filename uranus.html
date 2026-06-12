@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uranus | Solar System Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body data-planet="Uranus">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">⛢</span>
+      <div>
+        <p class="eyebrow">Planet</p>
+        <h1>Uranus</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#solar-system">Planets</a>
+    </nav>
+    <a class="btn btn-primary" href="index.html">Back</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Ice Giant</p>
+        <h2>Uranus: the tilted, blue-green ice giant.</h2>
+        <p>Uranus rotates on its side and has a cold atmosphere full of methane and subtle ring systems.</p>
+        <div class="hero-actions">
+          <a href="index.html#solar-system" class="btn btn-secondary">View Solar System</a>
+          <button id="favoriteButton" class="btn btn-primary">Add to Favorites</button>
+          <button id="exportPdfButton" class="btn btn-secondary">Export PDF</button>
+        </div>
+      </div>
+      <div class="hero-panel mission-card highlight">
+        <div class="planet-image uranus-image"></div>
+        <span class="tag">Quick facts</span>
+        <h3>Cold, tilted, and distant</h3>
+        <p>The planet has a peculiar tilt and an atmosphere dominated by hydrogen, helium, and methane.</p>
+        <div class="mission-meta">
+          <div>
+            <strong>Orbital period</strong>
+            <span>84 Earth years</span>
+          </div>
+          <div>
+            <strong>Moons</strong>
+            <span>27</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Planet Facts</p>
+        <h2>Uranus at a glance</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>19.2 AU</h3>
+          <p>Distance from Sun</p>
+        </div>
+        <div class="stat-card">
+          <h3>25,362 km</h3>
+          <p>Radius</p>
+        </div>
+        <div class="stat-card">
+          <h3>27</h3>
+          <p>Moons</p>
+        </div>
+      </div>
+      <div class="mission-card" style="margin-top: 1.5rem;">
+        <h3>Notable mission</h3>
+        <p>Voyager 2 flew past Uranus in 1986, delivering the first close-up images of its rings and moons.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Solar System Explorer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

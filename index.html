@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore SpaceX</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">✦</span>
+      <div>
+        <p class="eyebrow">Explore</p>
+        <h1>SpaceX Missions</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#solar-system">Solar System</a>
+      <a href="#missions">Missions</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#stats">Stats</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="btn btn-primary" id="launchButton">View Planets</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Solar System</p>
+        <h2>Explore each planet with interactive details and facts.</h2>
+        <p>Click a planet to visit its individual page and learn about orbit, size, atmosphere, and key mission insights.</p>
+        <div class="hero-actions">
+          <a href="#solar-system" class="btn btn-secondary">Explore Planets</a>
+          <button class="btn btn-transparent" id="watchVideo">Watch Preview</button>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="mission-card highlight">
+          <span class="tag">Solar Guide</span>
+          <h3>Planets at a glance</h3>
+          <p>Navigate through the eight planets to explore their characteristics, orbital period, and mission-ready facts.</p>
+          <div class="mission-meta">
+            <div>
+              <strong>Explore</strong>
+              <span>Mercury to Neptune</span>
+            </div>
+            <div>
+              <strong>Details</strong>
+              <span>Orbit, size, climate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solar-system" id="solar-system">
+      <div class="section-heading">
+        <p class="eyebrow">Solar System</p>
+        <h2>Choose a planet to open its information page</h2>
+      </div>
+      <div class="planet-grid">
+        <a class="planet-card" href="sun.html" data-animation>
+          <span class="planet-icon sun"></span>
+          <div>
+            <h3>Sun</h3>
+            <p>The star at the center of our solar system, powering every planet with light and energy.</p>
+          </div>
+        </a>
+        <a class="planet-card" href="mercury.html" data-animation>
+          <span class="planet-icon mercury"></span>
+          <div>
+            <h3>Mercury</h3>
+            <p>Smallest planet and closest to the Sun with extreme temperature swings.</p>
+          </div>
+        </a>
+        <a class="planet-card" href="venus.html" data-animation>
+          <span class="planet-icon venus"></span>
+          <div>
+            <h3>Venus</h3>
+            <p>A dense atmosphere and a runaway greenhouse effect make it the hottest planet.</p>
+          </div>
+        </a>
+        <a class="planet-card" href="earth.html" data-animation>
+          <span class="planet-icon earth"></span>
+          <div>
+            <h3>Earth</h3>
+            <p>Our home planet with liquid water, breathable air, and a protective magnetic field.</p>
+          </div>
+        </a>
+        <a class="planet-card" href="mars.html" data-animation>
+          <span class="planet-icon mars"></span>
+          <div>
+            <h3>Mars</h3>
+            <p>The red planet offers frozen water, ancient river valleys, and future crewed missions.</p>
+          </div>
+        </a>
+        <a class="planet-card" href="jupiter.html" data-animation>
+          <span class="planet-icon jupiter"></span>
+          <div>
+            <h3>Jupiter</h3>
+            <p>The largest planet with powerful storms, dozens of moons, and a massive gas envelope.</p>
+          </div>
+        </a>
+        <a class="planet-card" href="saturn.html" data-animation>
+          <span class="planet-icon saturn"></span>
+          <div>
+            <h3>Saturn</h3>
+            <p>World famous for its icy rings and more than 80 moons orbiting this gas giant.</p>
+          </div>
+        </a>
+        <a class="planet-card" href="uranus.html" data-animation>
+          <span class="planet-icon uranus"></span>
+          <div>
+            <h3>Uranus</h3>
+            <p>An ice giant that rolls on its side with a cold, methane-blue atmosphere.</p>
+          </div>
+        </a>
+        <a class="planet-card" href="neptune.html" data-animation>
+          <span class="planet-icon neptune"></span>
+          <div>
+            <h3>Neptune</h3>
+            <p>The farthest planet, known for supersonic winds and deep blue storms.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="fav-planet" id="favorite">
+      <div class="fav-copy">
+        <p class="eyebrow">Your Favorites</p>
+        <h3>Save planets to your favorites list.</h3>
+        <p>Visit any planet page and tap the button to add it to this list. Your favorites are stored in your browser and appear here immediately.</p>
+        <div class="hero-actions">
+          <a href="#solar-system" class="btn btn-secondary">Browse Planets</a>
+        </div>
+      </div>
+      <div class="fav-card">
+        <span class="tag">Favorite List</span>
+        <h3>Saved planets</h3>
+        <p id="favoriteCount">No planets saved yet. Add favorites from any planet page.</p>
+        <ul class="favorite-list" id="favoriteList"></ul>
+      </div>
+    </section>
+
+    <section class="cards-section" id="missions">
+      <div class="section-heading">
+        <p class="eyebrow">Mission Highlights</p>
+        <h2>Recent launches and milestones</h2>
+      </div>
+      <div class="card-grid">
+        <article class="mission-card" data-animation>
+          <span class="tag">Completed</span>
+          <h3>Falcon Heavy</h3>
+          <p>Dual-satellite deployment into GTO, highlighting reusable booster recovery and precision orbital insertion.</p>
+          <div class="mission-meta">
+            <strong>Booster</strong>
+            <span>B1052</span>
+          </div>
+        </article>
+        <article class="mission-card" data-animation>
+          <span class="tag">Upcoming</span>
+          <h3>Starlink 25</h3>
+          <p>New broadband satellites bound for low Earth orbit, continuing the global connectivity constellation.</p>
+          <div class="mission-meta">
+            <strong>Launch Date</strong>
+            <span>June 22, 2026</span>
+          </div>
+        </article>
+        <article class="mission-card" data-animation>
+          <span class="tag">Milestone</span>
+          <h3>Dragon Crew 9</h3>
+          <p>A crewed mission to the ISS with updated life-support systems and mission control telemetry.</p>
+          <div class="mission-meta">
+            <strong>Crew</strong>
+            <span>4 astronauts</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="timeline" id="timeline">
+      <div class="section-heading">
+        <p class="eyebrow">Launch Timeline</p>
+        <h2>Mission phases and key milestones</h2>
+      </div>
+      <div class="timeline-grid">
+        <div class="timeline-step">
+          <span>1</span>
+          <h4>Prelaunch</h4>
+          <p>Final checkouts, payload integration, and weather monitoring before countdown.</p>
+        </div>
+        <div class="timeline-step">
+          <span>2</span>
+          <h4>Liftoff</h4>
+          <p>Engines ignite and the rocket accelerates past the Kármán line at supersonic speeds.</p>
+        </div>
+        <div class="timeline-step">
+          <span>3</span>
+          <h4>Stage Separation</h4>
+          <p>First stage returns for recovery while the second stage continues payload insertion.</p>
+        </div>
+        <div class="timeline-step">
+          <span>4</span>
+          <h4>Payload Deployment</h4>
+          <p>Satellites are released into their target orbit with precise velocity and positioning.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" id="stats">
+      <div class="section-heading">
+        <p class="eyebrow">Launch Stats</p>
+        <h2>Performance metrics from recent missions</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>98%</h3>
+          <p>Successful landing rate for reusable boosters</p>
+        </div>
+        <div class="stat-card">
+          <h3>45</h3>
+          <p>Orbital missions completed this year</p>
+        </div>
+        <div class="stat-card">
+          <h3>7</h3>
+          <p>Upcoming missions scheduled in the next quarter</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">Stay Connected</p>
+        <h2>Join the next countdown.</h2>
+      </div>
+      <form class="contact-form" id="interestForm">
+        <label>
+          <span>Your email</span>
+          <input type="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Mission updates</span>
+          <select>
+            <option>Launch Alerts</option>
+            <option>Mission Recaps</option>
+            <option>Technical Briefings</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Explore SpaceX · Designed for interactive launch experiences</p>
+  </footer>
+
+  <div class="toast" id="toast">Thanks! You’re subscribed for mission updates.</div>
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal">×</button>
+      <h3>Mission Preview</h3>
+      <p>Experience the countdown and launch sequence with immersive animations, telemetry milestones, and mission insights.</p>
+      <div class="video-placeholder">Video Preview Coming Soon</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
